@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Jersom</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+  <nav>
+    <a href="index.html" class="nav-logo">JERSOM
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="Gallery.html">Gallery</a>
+      <a href="Blog.html">Blog</a>
+      <a href="Contact.html">Contact</a>
+    </div>
+    <div class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="page">
+    <div class="container">
+
+      <!-- ── HERO ── -->
+      <div class="gallery-hero">
+        <p class="section-tag">// Visual Archive</p>
+        <h1>Gallery <span class="glow-text">Foto</span></h1>
+        <p>Screenshot game, momen random, dan berbagai foto yang saya kumpulkan.</p>
+      </div>
+
+      <!-- ── FILTERS ── -->
+      <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="game">🎮 Game</button>
+        <button class="filter-btn" data-filter="irl">📷 IRL</button>
+      </div>
+
+      <!-- ── GRID ── -->
+      <div class="gallery-grid">
+
+        <div class="gallery-item reveal" data-cat="game">
+          <img
+            src="Hytale2026-01-16_05-07-51.png"
+            alt="Hytale Screenshot"
+            onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'><span class=\'ph-icon\'>🎮</span><span>Hytale Screenshot</span></div>'"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Hytale — Jan 2026</span>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-cat="game">
+          <img
+            src="Screenshot 2026-01-21 144747.png"
+            alt="Screenshot Jan 21"
+            onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'><span class=\'ph-icon\'>🖥️</span><span>Screenshot — 21 Jan</span></div>'"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Screenshot — 21 Jan 2026</span>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-cat="game">
+          <img
+            src="Screenshot 2026-01-24 233253.png"
+            alt="Screenshot Jan 24"
+            onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'><span class=\'ph-icon\'>🖥️</span><span>Screenshot — 24 Jan</span></div>'"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Screenshot — 24 Jan 2026</span>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-cat="game">
+          <img
+            src="Screenshot 2026-01-26 193627.png"
+            alt="Screenshot Jan 26"
+            onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'><span class=\'ph-icon\'>🖥️</span><span>Screenshot — 26 Jan</span></div>'"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Screenshot — 26 Jan 2026</span>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-cat="game">
+          <img
+            src="Screenshot 2026-02-10 021032.png"
+            alt="Screenshot Feb 10"
+            onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'><span class=\'ph-icon\'>🖥️</span><span>Screenshot — 10 Feb</span></div>'"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Screenshot — 10 Feb 2026</span>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-cat="game">
+          <img
+            src="Screenshot 2026-03-29 095845.png"
+            alt="Valorant Screenshot Mar 29"
+            onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'><span class=\'ph-icon\'>🎯</span><span>Valorant — 29 Mar</span></div>'"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Valorant — 29 Mar 2026</span>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-cat="game">
+          <img
+            src="skyrim-12th-anniversary-12-reasons-to-keep-playing-8-1920x1080-aa02b7d70aeb.jpg"
+            alt="Skyrim Anniversary"
+            onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'><span class=\'ph-icon\'>🐉</span><span>Skyrim Anniversary</span></div>'"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Skyrim — Anniversary</span>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-cat="irl">
+          <img
+            src="WhatsApp Image 2026-03-28 at 21.31.01.jpeg"
+            alt="IRL Photo Mar 28"
+            onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'><span class=\'ph-icon\'>📷</span><span>Foto — 28 Mar</span></div>'"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-caption">IRL — 28 Mar 2026</span>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-cat="irl">
+          <img
+            src="WhatsApp Image 2026-03-23 at 01.24.41.jpeg"
+            alt="IRL Photo Mar 23"
+            onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'><span class=\'ph-icon\'>📷</span><span>Foto — 23 Mar</span></div>'"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-caption">IRL — 23 Mar 2026</span>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-cat="irl">
+          <img
+            src="WhatsApp Image 2026-02-14 at 20.51.26.jpeg"
+            alt="IRL Photo Feb 14"
+            onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'><span class=\'ph-icon\'>📷</span><span>Foto — 14 Feb</span></div>'"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-caption">IRL — 14 Feb 2026</span>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-cat="irl">
+          <img
+            src="WhatsApp Image 2026-03-05 at 22.38.22.jpeg"
+            alt="IRL Photo Mar 05"
+            onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'><span class=\'ph-icon\'>📷</span><span>Foto — 05 Mar</span></div>'"
+          >
+          <div class="gallery-overlay">
+            <span class="gallery-caption">IRL — 05 Mar 2026</span>
+          </div>
+        </div>
+
+      </div><!-- /gallery-grid -->
+
+    </div><!-- /container -->
+
+  </div><!-- /page -->
+
+  <!-- ── LIGHTBOX ── -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lightbox-close" id="lbClose" aria-label="Tutup">✕</button>
+    <img id="lbImg" src="" alt="">
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

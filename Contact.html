@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Jersom</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+  <nav>
+    <a href="index.html" class="nav-logo">JERSOM
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="Gallery.html">Gallery</a>
+      <a href="Blog.html">Blog</a>
+      <a href="Contact.html">Contact</a>
+    </div>
+    <div class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <div class="page">
+    <div class="container">
+
+      <!-- ── HERO ── -->
+      <div class="contact-hero">
+        <p class="section-tag">// Get in Touch</p>
+        <h1>Kontak <span class="glow-text">&amp; Data Diri</span></h1>
+        <p>Temukan saya di berbagai platform atau kirim pesan langsung melalui form di bawah ini.</p>
+      </div>
+
+      <!-- ── LAYOUT ── -->
+      <div class="contact-layout">
+
+        <!-- LEFT: Info -->
+        <div>
+
+          <!-- Profile card -->
+          <div class="contact-block reveal" style="margin-bottom: 24px;">
+            <h2>// Data Diri</h2>
+
+            <div class="contact-item">
+              <div class="ci-icon">👤</div>
+              <div>
+                <div class="ci-label">Nama Lengkap</div>
+                <div class="ci-value">Jeremy Sompie</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="ci-icon">🎓</div>
+              <div>
+                <div class="ci-label">Universitas</div>
+                <div class="ci-value">Universitas Sam Ratulangi Manado</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="ci-icon">💻</div>
+              <div>
+                <div class="ci-label">Program Studi</div>
+                <div class="ci-value">Teknik Informatika</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="ci-icon">📍</div>
+              <div>
+                <div class="ci-label">Lokasi</div>
+                <div class="ci-value">Manado, Sulawesi Utara</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Professional block -->
+          <div class="contact-block reveal" style="margin-bottom: 24px;">
+            <h2>Profesional</h2>
+
+            <div class="contact-item">
+              <div class="ci-icon">📧</div>
+              <div>
+                <div class="ci-label">Main Email</div>
+                <div class="ci-value">
+                  <a href="mailto:sompiejeremy@gmail.com">sompiejeremy@gmail.com</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="ci-icon">🏫</div>
+              <div>
+                <div class="ci-label">Email UNSRAT</div>
+                <div class="ci-value">
+                  <a href="mailto:jeremysompie026@student.unsrat.ac.id">jeremysompie026@student.unsrat.ac.id</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="ci-icon">🐙</div>
+              <div>
+                <div class="ci-label">GitHub</div>
+                <div class="ci-value">
+                  <a href="https://github.com/jersoomp" target="_blank" rel="noopener">github.com/jersoomp</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gaming & Social block -->
+          <div class="contact-block reveal">
+            <h2>// Social &amp; Gaming</h2>
+
+            <div class="contact-item">
+              <div class="ci-icon">📸</div>
+              <div>
+                <div class="ci-label">Instagram</div>
+                <div class="ci-value">
+                  <a href="https://instagram.com/Jersoomp" target="_blank" rel="noopener">@Jersoomp</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="ci-icon">🎮</div>
+              <div>
+                <div class="ci-label">Steam</div>
+                <div class="ci-value">
+                  <a href="https://steamcommunity.com/profiles/76561199006164190/" target="_blank" rel="noopener">
+                    Lihat Profil Steam
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="ci-icon">💬</div>
+              <div>
+                <div class="ci-label">Discord</div>
+                <div class="ci-value" style="color: #7289da;">stupidbanana0</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="ci-icon">⚔️</div>
+              <div>
+                <div class="ci-label">Riot</div>
+                <div class="ci-value" style="color: #dd1111;">2255</div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /left -->
+
+        <!-- RIGHT: Form -->
+        <div>
+          <div class="contact-block reveal" style="position: sticky; top: calc(var(--nav-h) + 20px);">
+            <h2>// Kirim Pesan</h2>
+
+            <div id="contactForm" class="contact-form">
+              <div class="form-group">
+                <label for="name">Nama</label>
+                <input type="text" id="name" name="name" placeholder="Nama kamu..." required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="email@contoh.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subjek</label>
+                <input type="text" id="subject" name="subject" placeholder="Tentang apa?">
+              </div>
+
+              <div class="form-group">
+                <label for="message">Pesan</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tulis pesanmu di sini..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%; text-align:center;">
+                Kirim Pesan
+              </button>
+            </div>
+
+            <div class="form-success" id="formSuccess">
+              ✓ &nbsp; Pesan berhasil dikirim! Terima kasih sudah menghubungi saya.
+            </div>
+
+          </div>
+        </div><!-- /right -->
+
+      </div><!-- /contact-layout -->
+
+    </div><!-- /container -->
+
+  </div><!-- /page -->
+
+  <script src="main.js"></script>
+</body>
+</html>
